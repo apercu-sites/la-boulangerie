@@ -203,11 +203,11 @@ sup { font-size: .6em; }
 
 /* ---------- Split text animation ---------- */
 .split .w { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: .12em; margin-bottom: -.12em; }
-.split .w > span { display: inline-block; transform: translateY(110%); animation: wordUp .95s var(--ease) forwards; animation-delay: calc(var(--i) * 70ms + 700ms); }
-.split .c { display: inline-block; opacity: 0; transform: translateY(40%) rotate(6deg); filter: blur(6px); animation: charIn .9s var(--ease) forwards; animation-delay: calc(var(--i) * 55ms + 800ms); }
+.split .w > span { display: inline-block; transform: translateY(110%); animation: wordUp .7s var(--ease) forwards; animation-delay: calc(var(--i) * 45ms + 250ms); }
+.split .c { display: inline-block; opacity: 0; transform: translateY(40%) rotate(6deg); filter: blur(6px); animation: charIn .65s var(--ease) forwards; animation-delay: calc(var(--i) * 30ms + 300ms); }
 @keyframes wordUp { to { transform: none; } }
 @keyframes charIn { to { opacity: 1; transform: none; filter: none; } }
-.js .fade-up { opacity: 0; animation: fadeUp 1s var(--ease) forwards; animation-delay: calc(var(--d, 0ms) + 900ms); }
+.js .fade-up { opacity: 0; animation: fadeUp .7s var(--ease) forwards; animation-delay: calc(var(--d, 0ms) + 300ms); }
 @keyframes fadeUp { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
 
 /* ---------- Sections ---------- */
@@ -586,3 +586,8 @@ input, select, textarea, button { font-size: max(16px, 1em); } /* évite le zoom
   .nav.is-open::before { opacity: 0; transition: none; }
   .nav__toggle, .sub-toggle { -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
 }
+
+/* ---------- Carte à la demande ---------- */
+.map__consent { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1rem; min-height: 360px; height: 100%; padding: 2rem; text-align: center; background: var(--cream-2); color: var(--ink); }
+.map__consent p { margin: 0; }
+.map__note { font-size: .9rem; color: var(--ink-soft); max-width: 28rem; }

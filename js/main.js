@@ -53,10 +53,15 @@
     li.classList.toggle('is-open', open);
     btn.setAttribute('aria-expanded', open);
   }));
+  const closeSubs = () => $$('.has-sub.is-open').forEach(o => { o.classList.remove('is-open'); $('.sub-toggle', o).setAttribute('aria-expanded', 'false'); });
   document.addEventListener('click', e => {
-    if (!e.target.closest('.has-sub')) $$('.has-sub.is-open').forEach(o => { o.classList.remove('is-open'); $('.sub-toggle', o).setAttribute('aria-expanded', 'false'); });
+    if (!e.target.closest('.has-sub')) closeSubs();
   });
-  document.addEventListener('keydown', e => { if (e.key === 'Escape') { closeMenu(); $$('.has-sub.is-open').forEach(o => o.classList.remove('is-open')); } });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') { closeMenu(); closeSubs(); } });
+  // un lien du menu vers la page en cours ne recharge rien : on referme le menu nous-mêmes
+  nav.addEventListener('click', e => { if (e.target.closest('a[href]')) closeMenu(); });
+  // retour arrière : la page revient telle qu'elle était, menu ouvert compris
+  addEventListener('pageshow', e => { if (e.persisted) { closeMenu(); closeSubs(); } });
 
   /* ---------- Page transitions ---------- */
   const curtain = $('.curtain');
@@ -214,6 +219,13 @@
     box.addEventListener('touchstart', e => { sx = e.touches[0].clientX; }, { passive: true });
     box.addEventListener('touchend', e => { if (sx === null) return; const dx = e.changedTouches[0].clientX - sx; if (Math.abs(dx) > 50) show(idx + (dx < 0 ? 1 : -1)); sx = null; });
   }
+
+  /* ---------- Carte Google : chargée seulement à la demande ---------- */
+  $$('[data-map]').forEach(m => $('button', m).addEventListener('click', () => {
+    const f = document.createElement('iframe');
+    f.title = m.dataset.mapTitle; f.src = m.dataset.map; f.referrerPolicy = 'no-referrer-when-downgrade';
+    m.replaceChildren(f); f.focus();
+  }));
 
   $$('[data-year]').forEach(y => { y.textContent = new Date().getFullYear(); });
 })();

@@ -1,0 +1,21 @@
+# La Boulangerie
+
+> Boulangerie-pâtisserie artisanale à Marseille (14e arrondissement) : pains, pâtisseries trompe-l'œil, sandwichs et formules midi, plats traiteur. Ouverte en 2022.
+
+## Informations pratiques
+- Adresse : 17 avenue Alexandre Ansaldi, 13014 Marseille
+- Téléphone : 04 91 37 00 61
+- Horaires : ouvert tous les jours, de 6 h à 21 h
+- Sur place : tables disponibles pour déjeuner ou goûter ; tout est aussi à emporter
+- Plan d'accès : https://www.google.com/maps/search/?api=1&query=La+Boulangerie+17+avenue+Alexandre+Ansaldi+13014+Marseille
+
+## Pages du site
+- [Accueil](https://www.laboulangerie-marseille.fr/) : présentation de la boulangerie
+- [Pâtisseries](https://www.laboulangerie-marseille.fr/patisseries.html) : bûches de Noël, trompe-l'œil, entremets, tartes et grands classiques
+- [Pains](https://www.laboulangerie-marseille.fr/pains.html) : la carte des pains et leurs prix
+- [Snacking et traiteur](https://www.laboulangerie-marseille.fr/snacking-traiteur.html) : sandwichs, formules midi, plats
+- [Commandes](https://www.laboulangerie-marseille.fr/commandes.html) : commander des gâteaux et du pain
+- [La boutique](https://www.laboulangerie-marseille.fr/boutique.html) : le lieu et ses services
+- [Notre histoire](https://www.laboulangerie-marseille.fr/histoire.html) et [Savoir-faire](https://www.laboulangerie-marseille.fr/savoir-faire.html)
+- [Contact et accès](https://www.laboulangerie-marseille.fr/contact.html)
+- [Questions fréquentes](https://www.laboulangerie-marseille.fr/faq.html)
