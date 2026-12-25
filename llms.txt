@@ -1,6 +1,6 @@
 # La Boulangerie
 
-> Boulangerie-pâtisserie artisanale à Marseille (14e arrondissement) : pains, pâtisseries trompe-l'œil, sandwichs et formules midi, plats traiteur. Ouverte en 2022.
+> Boulangerie-pâtisserie artisanale à Marseille (14e arrondissement), tout est fait maison dans le laboratoire derrière la boutique (visite possible) : pains, pâtisseries trompe-l'œil, sandwichs et formules midi, plats traiteur. Ouverte en 2022.
 
 ## Informations pratiques
 - Adresse : 17 avenue Alexandre Ansaldi, 13014 Marseille
@@ -16,6 +16,7 @@
 - [Snacking et traiteur](https://www.laboulangerie-marseille.fr/snacking-traiteur.html) : sandwichs, formules midi, plats
 - [Commandes](https://www.laboulangerie-marseille.fr/commandes.html) : commander des gâteaux et du pain
 - [La boutique](https://www.laboulangerie-marseille.fr/boutique.html) : le lieu et ses services
+- [Le laboratoire](https://www.laboulangerie-marseille.fr/laboratoire.html) : le laboratoire fait maison derrière la boutique, visite bienvenue
 - [Notre histoire](https://www.laboulangerie-marseille.fr/histoire.html) et [Savoir-faire](https://www.laboulangerie-marseille.fr/savoir-faire.html)
 - [Contact et accès](https://www.laboulangerie-marseille.fr/contact.html)
 - [Questions fréquentes](https://www.laboulangerie-marseille.fr/faq.html)
