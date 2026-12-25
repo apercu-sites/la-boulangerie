@@ -1,5 +1,13 @@
 ErrorDocument 404 /404.html
 
+RewriteEngine On
+# Toujours en HTTPS
+RewriteCond %{HTTPS} !=on
+RewriteRule ^ https://www.laboulangerie-marseille.fr%{REQUEST_URI} [L,R=301]
+# Sans "www" vers avec "www"
+RewriteCond %{HTTP_HOST} ^laboulangerie-marseille\.fr$ [NC]
+RewriteRule ^ https://www.laboulangerie-marseille.fr%{REQUEST_URI} [L,R=301]
+
 <IfModule mod_expires.c>
   ExpiresActive On
   ExpiresByType image/webp "access plus 1 year"
