@@ -264,6 +264,7 @@ sup { font-size: .6em; }
 .univers { position: relative; display: block; border-radius: var(--radius); overflow: hidden; aspect-ratio: 3/4; color: #fff; text-decoration: none; isolation: isolate; }
 .univers picture, .univers img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; transition: transform 1.1s var(--ease); }
 .univers::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(to top, rgba(10,9,7,.9) 10%, rgba(10,9,7,.1) 60%); transition: background .5s; }
+.univers:first-child img { object-position: 31% 45%; }
 .univers:hover img { transform: scale(1.08); }
 .univers:hover::after { background: linear-gradient(to top, rgba(10,9,7,.92) 25%, rgba(10,9,7,.25) 80%); }
 .univers__body { position: absolute; inset: auto 0 0; padding: 28px; display: flex; flex-direction: column; gap: 4px; }
