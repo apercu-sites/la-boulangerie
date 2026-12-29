@@ -26,4 +26,10 @@ RewriteRule ^ https://www.laboulangerie-marseille.fr%{REQUEST_URI} [L,R=301]
   Header always set Referrer-Policy "strict-origin-when-cross-origin"
   Header always set X-Frame-Options "SAMEORIGIN"
   Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+  # HTTPS imposé aux navigateurs (7 jours pour commencer ; à porter à 1 an après le contrôle du renouvellement des certificats)
+  Header always set Strict-Transport-Security "max-age=604800"
+  # Polices : cache long (le type MIME woff2 n'est pas toujours reconnu par ExpiresByType)
+  <FilesMatch "\.woff2$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
 </IfModule>
