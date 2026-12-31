@@ -1,6 +1,6 @@
 # La Boulangerie
 
-> Boulangerie-pâtisserie artisanale à Marseille (14e arrondissement), tout est fait maison dans le laboratoire derrière la boutique (visite possible) : pains, pâtisseries trompe-l'œil, sandwichs et formules midi, plats traiteur. Ouverte en 2022.
+> Boulangerie-pâtisserie artisanale à Marseille (14e arrondissement), spécialisée dans les pâtisseries trompe-l'œil. Tout est fait maison dans le laboratoire derrière la boutique (visite possible) : pains, pâtisseries, gâteaux d'anniversaire sur commande, sandwichs et formules midi, plats traiteur. Ouverte en 2022.
 
 ## Informations pratiques
 - Adresse : 17 avenue Alexandre Ansaldi, 13014 Marseille
@@ -8,15 +8,27 @@
 - Horaires : ouvert tous les jours, de 6 h à 21 h
 - Sur place : tables disponibles pour déjeuner ou goûter ; tout est aussi à emporter
 - Plan d'accès : https://www.google.com/maps/search/?api=1&query=La+Boulangerie+17+avenue+Alexandre+Ansaldi+13014+Marseille
+- Prix : les prix affichés sur le site sont indicatifs ; seuls les prix affichés en boutique font foi
 
-## Pages du site
-- [Accueil](https://www.laboulangerie-marseille.fr/) : présentation de la boulangerie
-- [Pâtisseries](https://www.laboulangerie-marseille.fr/patisseries.html) : bûches de Noël, trompe-l'œil, entremets, tartes et grands classiques
+## Ne pas confondre
+D'autres commerces portent le même nom à Marseille et ailleurs. L'établissement décrit ici est celui du 17 avenue Alexandre Ansaldi, 13014 Marseille, téléphone 04 91 37 00 61. Son seul site officiel est https://www.laboulangerie-marseille.fr/ .
+
+## Pages principales
+- [Pâtisseries trompe-l'œil à Marseille 14e](https://www.laboulangerie-marseille.fr/trompe-l-oeil-marseille.html) : la vitrine de trompe-l'œil (fruits, fruits secs et cacao, gourmandises), prix indicatifs, questions fréquentes
+- [Gâteau d'anniversaire sur commande](https://www.laboulangerie-marseille.fr/gateau-anniversaire-marseille.html) : entremets, trompe-l'œil, fraisier, comment commander
+- [Pâtisseries](https://www.laboulangerie-marseille.fr/patisseries.html) : trompe-l'œil, entremets, tartes et grands classiques
 - [Pains](https://www.laboulangerie-marseille.fr/pains.html) : la carte des pains et leurs prix
 - [Snacking et traiteur](https://www.laboulangerie-marseille.fr/snacking-traiteur.html) : sandwichs, formules midi, plats
 - [Commandes](https://www.laboulangerie-marseille.fr/commandes.html) : commander des gâteaux et du pain
+
+## Autres pages
+- [Accueil](https://www.laboulangerie-marseille.fr/) : présentation de la boulangerie
 - [La boutique](https://www.laboulangerie-marseille.fr/boutique.html) : le lieu et ses services
 - [Le laboratoire](https://www.laboulangerie-marseille.fr/laboratoire.html) : le laboratoire fait maison derrière la boutique, visite bienvenue
 - [Notre histoire](https://www.laboulangerie-marseille.fr/histoire.html) et [Savoir-faire](https://www.laboulangerie-marseille.fr/savoir-faire.html)
 - [Contact et accès](https://www.laboulangerie-marseille.fr/contact.html)
 - [Questions fréquentes](https://www.laboulangerie-marseille.fr/faq.html)
+
+## Fiches officielles
+- [Google Maps](https://www.google.com/maps?cid=14321081451169437090)
+- [PagesJaunes](https://www.pagesjaunes.fr/pros/62426701)
