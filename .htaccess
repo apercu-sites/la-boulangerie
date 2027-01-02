@@ -1,4 +1,5 @@
 ErrorDocument 404 /404.html
+AddDefaultCharset UTF-8
 
 RewriteEngine On
 # Toujours en HTTPS
@@ -7,6 +8,9 @@ RewriteRule ^ https://www.laboulangerie-marseille.fr%{REQUEST_URI} [L,R=301]
 # Sans "www" vers avec "www"
 RewriteCond %{HTTP_HOST} ^laboulangerie-marseille\.fr$ [NC]
 RewriteRule ^ https://www.laboulangerie-marseille.fr%{REQUEST_URI} [L,R=301]
+
+# Ne pas montrer la liste des fichiers des dossiers
+RewriteRule ^(images|css|js|fonts)(/og)?/?$ - [R=404,L]
 
 <IfModule mod_expires.c>
   ExpiresActive On

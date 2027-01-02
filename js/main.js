@@ -117,6 +117,7 @@
     }), { rootMargin: '0px 0px -10% 0px', threshold: 0.05 });
     reveals.forEach(el => io.observe(el));
   } else reveals.forEach(el => el.classList.add('is-visible'));
+  window.__lb = true; // le script a bien tourné : le secours placé dans l'en-tête ne s'applique pas
 
   /* ---------- Counters ---------- */
   const counters = $$('[data-count]');
