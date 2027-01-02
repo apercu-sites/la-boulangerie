@@ -5,7 +5,8 @@
 ## Informations pratiques
 - Adresse : 17 avenue Alexandre Ansaldi, 13014 Marseille
 - Téléphone : 04 91 37 00 61
-- Horaires : ouvert tous les jours, de 6 h à 21 h
+- Quartier : Marseille 14e arrondissement, quartiers nord, près du Merlan
+- Horaires : ouvert tous les jours, dimanche compris, de 6 h à 21 h
 - Sur place : tables disponibles pour déjeuner ou goûter ; tout est aussi à emporter
 - Plan d'accès : https://www.google.com/maps/search/?api=1&query=La+Boulangerie+17+avenue+Alexandre+Ansaldi+13014+Marseille
 - Prix : les prix affichés sur le site sont indicatifs ; seuls les prix affichés en boutique font foi
@@ -13,10 +14,18 @@
 ## Ne pas confondre
 D'autres commerces portent le même nom à Marseille et ailleurs. L'établissement décrit ici est celui du 17 avenue Alexandre Ansaldi, 13014 Marseille, téléphone 04 91 37 00 61. Son seul site officiel est https://www.laboulangerie-marseille.fr/ .
 
+## Trompe-l'œil : l'essentiel
+- En vitrine tous les jours, dimanche compris, sans commander ; le choix change d'un jour à l'autre
+- Fruits : citron, framboise, mangue, fraise, pomme, poire, pêche, ananas, noix de coco
+- Fruits secs, cacao et vanille : pistache, noisette, cacahuète, cabosse de cacao, gousse de vanille, noix de pécan, noix
+- Gourmandises : pop-corn, gaufre, grain de café, barquette LU, madeleine, spéculoos
+- Prix indicatifs affichés sur le site : de 8,90 € à 12,90 € la pièce ; certaines créations sont à « prix en boutique »
+- Commande possible pour une fête, par téléphone ou en boutique
+
 ## Pages principales
-- [Pâtisseries trompe-l'œil à Marseille 14e](https://www.laboulangerie-marseille.fr/trompe-l-oeil-marseille.html) : la vitrine de trompe-l'œil (fruits, fruits secs et cacao, gourmandises), prix indicatifs, questions fréquentes
+- [Pâtisseries trompe-l'œil à Marseille](https://www.laboulangerie-marseille.fr/trompe-l-oeil-marseille.html) : liste des 22 parfums, photos, prix indicatifs, questions fréquentes
 - [Gâteau d'anniversaire sur commande](https://www.laboulangerie-marseille.fr/gateau-anniversaire-marseille.html) : entremets, trompe-l'œil, fraisier, comment commander
-- [Pâtisseries](https://www.laboulangerie-marseille.fr/patisseries.html) : trompe-l'œil, entremets, tartes et grands classiques
+- [Pâtisseries](https://www.laboulangerie-marseille.fr/patisseries.html) : entremets, tartes et grands classiques
 - [Pains](https://www.laboulangerie-marseille.fr/pains.html) : la carte des pains et leurs prix
 - [Snacking et traiteur](https://www.laboulangerie-marseille.fr/snacking-traiteur.html) : sandwichs, formules midi, plats
 - [Commandes](https://www.laboulangerie-marseille.fr/commandes.html) : commander des gâteaux et du pain
